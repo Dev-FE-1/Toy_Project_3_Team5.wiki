@@ -1,5 +1,5 @@
 # Issues, PR
-이슈와 PR은 다음과 같이 작성하며, Keyword는 Issues(혹은 PR)의 Labels를 기준으로 합니다.
+이슈와 PR은 다음과 같이 작성하며, Keyword는 Issues(혹은 PR)의 Labels를 기준으로 **소문자** 작성합니다.
 ```
 👉 [keyword] 이슈(혹은 PR) 제목
 예) [feature] OO 기능 구현
@@ -20,7 +20,6 @@
 ```
 ```
 📌 Commit Keyword
-
 feature : 새로운 기능 추가
 fix : 버그 수정
 docs : 문서 수정
