@@ -1,4 +1,4 @@
 # [🏠 HOME](Home)
 
 # 📜 RULES
-- [Git Convention](Convention)
+- [[Git Convention]]
