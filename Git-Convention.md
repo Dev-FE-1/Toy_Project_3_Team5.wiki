@@ -2,7 +2,7 @@
 이슈와 PR은 다음과 같이 작성하며, Keyword는 Issues(혹은 PR)의 Labels를 기준으로 **소문자** 작성합니다.
 ```
 👉 [keyword] 이슈(혹은 PR) 제목
-예) [feature] OO 기능 구현
+예) [feature] 로그인 기능 구현
 ```
 
 # 📌 Branch
