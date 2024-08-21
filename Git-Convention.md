@@ -9,14 +9,14 @@
 브랜치는 다음과 같이 생성합니다.
 ```
 👉 keyword/브랜치이름-#이슈번호
-예) feature/login-page-#35
+예) feature/login-logic-#35
 ```
 
 # 📌 Commit
 커밋 메시지는 다음과 같이 작성합니다.
 ```
 👉 keyword: 설명 #이슈번호
-예) feature: 로그인 페이지 UI 구현 #35
+예) feature: 로그인 기능 구현 #35
 ```
 ```
 ◼️ Commit Keyword
