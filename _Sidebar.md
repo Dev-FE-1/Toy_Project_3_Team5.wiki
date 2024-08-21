@@ -1,4 +1,4 @@
-# [🏠 홈](Home)
+# [🏠 HOME](Home)
 
-# 📜 규칙
-- [컨벤션](Convention)
+# 📜 RULES
+- [Git Convention](Convention)
